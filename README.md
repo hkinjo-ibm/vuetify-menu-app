@@ -1,5 +1,51 @@
-# Vue 3 + Vite
+# Vue Navigation Drawer Demo
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Vue 3 + Vuetify を使用したレスポンシブ対応のナビゲーションドロワーのデモアプリケーションです。
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 機能
+
+- **メインナビゲーションドロワー**: サイドメニューの基本機能
+- **サブメニュー（横スライド）**: 設定項目をクリックすると右側にスライド表示
+- **レスポンシブ対応**: 画面サイズに応じてUI要素が切り替わる
+- **スマートなz-index管理**: App Barとの重なり順を適切に制御
+
+## デモの特徴
+
+### デスクトップ（lg以上）
+- メインドロワーは常時表示
+- サブメニューはメインドロワーの右側にスライド表示
+
+### タブレット・モバイル（md以下）
+- App Bar が表示される
+- メインドロワーは開閉可能（ハンバーガーメニュー）
+- サブメニューはApp Barより上のレイヤーに表示
+- オーバーレイクリック時は両方のメニューが閉じる
+
+## 技術スタック
+
+- **Vue 3** (Composition API)
+- **Vuetify 3** (Material Design)
+- **Vite** (開発環境)
+
+## セットアップ
+
+
+# 依存関係のインストール
+npm install
+
+# 開発サーバー起動
+npm run dev
+
+# ビルド
+npm run build
+
+## 主な実装ポイント
+
+- `useDisplay()` によるブレークポイント制御
+- `computed` による動的スタイル設定
+- `watch` によるメニュー状態の連動制御
+- Vuetifyのレイヤー管理に統合したz-index制御
+
+## ブラウザサポート
+
+モダンブラウザ（ES2015+対応）
