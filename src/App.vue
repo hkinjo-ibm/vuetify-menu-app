@@ -27,10 +27,6 @@ const submenuStyle = computed(() => ({
   zIndex: mdAndDown.value ? 1007 : 1004
 }))
 
-// App Barの動的スタイル
-const appbarStyle = computed(() => ({
-  zIndex: mdAndDown.value ? 1006 : 'auto'
-}))
 </script>
 
 <template>
@@ -64,7 +60,6 @@ const appbarStyle = computed(() => ({
     <!-- md以下のときだけ表示する App Bar -->
     <v-app-bar 
       v-if="mdAndDown" 
-      :style="appbarStyle"
       app 
       dark
       >
